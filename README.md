@@ -110,7 +110,7 @@ University Academic Research - Submitted to Conference; Decision Pending
 | **Backend** | Node.js, Express.js, FastAPI, Laravel, CodeIgniter, REST APIs, JWT authentication, Role-Based Access Control, MVC architecture |
 | **Frontend** | React, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap |
 | **Databases** | PostgreSQL, MongoDB, MySQL, Prisma |
-| **AI and Automation** | Primary AI integration: OpenAI API, Google Gemini API. Practical exposure: Hugging Face, LangChain, Llama, n8n. AI API integration, workflow automation |
+| **AI and Automation** | Primary AI integration: OpenAI API, Google Gemini API. Practical exposure: Hugging Face, Llama, n8n. AI API integration, workflow automation |
 | **Tools and Deployment** | Git, GitHub, Docker, Postman, Vercel, Render, Firebase, Cloudflare, Cloudinary, Figma, VS Code |
 
 ## GitHub Analytics
